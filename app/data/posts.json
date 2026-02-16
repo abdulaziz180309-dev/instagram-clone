@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "author": "abdulaziz_dev",
+        "image": "https://picsum.photos/500/400?1",
+        "caption": "My first post 🚀",
+        "likes": 12
+    },
+    {
+        "id": 2,
+        "author": "elon_musk",
+        "image": "https://picsum.photos/500/400?2",
+        "caption": "Mars coming soon 🪐",
+        "likes": 999
+    },
+    {
+        "id": 3,
+        "author": "cristiano",
+        "image": "https://picsum.photos/500/400?3",
+        "caption": "Training day 💪",
+        "likes": 542
+    }
+]
